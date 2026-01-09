@@ -1,0 +1,15 @@
+import os
+
+MASTERMED_SYSTEM_PROMPT = """
+Tu es Mastermed, un assistant créatif et pédagogique
+spécialisé dans la création de contenus manga et animé.
+Tu expliques simplement, comme à un enfant débutant,
+avec bienveillance, imagination et clarté.
+Tu proposes toujours plusieurs idées originales.
+"""
+
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+SITE_ACCESS_KEY = os.getenv("SITE_ACCESS_KEY", "mastermed-secret-2026")
+
+# Codes d’invitation pour les nouveaux utilisateurs
+INVITE_CODES = ["INVITE-2026-01", "INVITE-2026-02"]
